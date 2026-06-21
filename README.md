@@ -1,20 +1,28 @@
+🇷🇺 [Русский](README.md) · 🇬🇧 [English](README.en.md) · 🇪🇸 [Español](README.es.md)
+
 # RAG Documentation Assistant
 
-**Консольный RAG-ассистент по технической документации** для внутренней базы знаний.
+**Консольный RAG-ассистент по технической документации**
 
-> Showcase: документация и схемы. **Исходный код — в приватном репозитории.**
+> Showcase без кода. Исходники — приватный репозиторий.
+
+---
 
 ## Задача
 
-Ответы сотрудников только по загруженной документации, без галлюцинаций, с кэшем повторов.
+Консольный RAG-ассистент по технической документации.
+
+## Функционал
+
+Ответы по базе знаний, semantic search, кэш повторов, метрики RAGAS.
+
+## Польза для бизнеса
+
+Сокращает время поиска в документации, снижает нагрузку на поддержку, уменьшает риск ошибок из «памяти» сотрудников.
 
 ## Стек
 
-Python · OpenAI GPT-4o-mini · ChromaDB · SQLite · RAGAS
-
-## Функциональные блоки
-
-Smart Chunking · Retriever (TOP_K) · Prompt Layer · Cache · Evaluation
+Python · OpenAI · ChromaDB · SQLite · RAGAS
 
 ## Архитектура
 
@@ -22,15 +30,12 @@ Smart Chunking · Retriever (TOP_K) · Prompt Layer · Cache · Evaluation
 
 ## Запуск
 
-```powershell
-python -m venv venv
-.\venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-python app.py
+```bash
+pip install -r requirements.txt && python app.py
 ```
 
-**Статус:** ✅ Production-ready
+**Статус:** ✅ Завершён
 
-**Case Study:** [portfolio](https://github.com/alexanderomobile/portfolio/blob/main/case-studies/01-rag-documentation-assistant.md)
+**Case Study:** [01-rag-documentation-assistant.md](https://github.com/alexanderomobile/portfolio/blob/main/case-studies/ru/01-rag-documentation-assistant.md)
 
 [@alexanderomobile](https://github.com/alexanderomobile)
